@@ -1,0 +1,22 @@
+environment = "production"
+
+proxmox_api_url          = "https://proxmox.example.com:8006/api2/json"
+proxmox_api_token_id     = "terraform@pam!terraform-token"
+proxmox_api_token_secret = "xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx"
+proxmox_tls_insecure     = true
+proxmox_target_node      = "pve"
+proxmox_storage          = "local-lvm"
+proxmox_bridge           = "vmbr0"
+
+cloud_init_user     = "deploy"
+cloud_init_password = "changeme"
+
+dns_servers = ["10.0.0.1", "8.8.8.8"]
+
+ssh_public_keys = {
+  admin = "ssh-ed25519 AAAA... admin@company.com"
+}
+
+admin_users = ["admin"]
+
+allowed_ssh_sources = ["10.0.0.0/8"]
